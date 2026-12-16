@@ -1,0 +1,2 @@
+import type {MetadataRoute} from 'next';
+export default function sitemap():MetadataRoute.Sitemap{const base=process.env.NEXT_PUBLIC_SITE_URL||'https://highonpeptides.com';return ['','/directory','/submit-listing','/sponsorship','/listing-standards','/about','/contact','/claim-listing','/privacy','/terms'].map(p=>({url:`${base}${p}`,lastModified:new Date(),changeFrequency:'weekly',priority:p===''?1:.7}))}
